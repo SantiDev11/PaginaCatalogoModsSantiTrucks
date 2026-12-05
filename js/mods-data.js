@@ -18,7 +18,8 @@ export const categorias = {
   clima: "Clima",
   mecanica: "Mecánica",
   multimedia: "Multimedia",
-  plugin: "Plugins"
+  plugin: "Plugins",
+  camaras: "Cámaras"
 };
 
 export const mods = [
@@ -91,6 +92,23 @@ export const mods = [
     ],
     imagen: "assets/images/plugin-suciedad.jpg",
     alt: "Portada de Plugin de Suciedad Santi Trucks: Kenworth negro cubierto de barro levantando polvo en una carretera colombiana al atardecer"
+  },
+  {
+    id: "real-cameras-santitrucks",
+    nombre: "Real Cameras SantiTrucks",
+    descripcion: "Mod de cámaras profesionales: más realismo, perspectivas únicas y movimientos suaves.",
+    categoria: "camaras",
+    estado: "disponible",
+    precio: 10000,
+    detalles: { Juego: "American Truck Simulator", Versión: "1.0.0", Entrega: "Digital" },
+    caracteristicas: [
+      "Más realismo",
+      "Perspectivas únicas",
+      "Movimientos suaves",
+      "Compatible con RealMap"
+    ],
+    imagen: "assets/images/real-cameras-santitrucks.jpg",
+    alt: "Portada de Real Cameras SantiTrucks v1.0.0: International blanco con remolque refrigerado en carretera mojada al atardecer, mod de cámaras profesionales"
   }
 ];
 
@@ -123,6 +141,24 @@ export const combos = [
     id: "combo-multimedia-suciedad",
     nombre: "Combo Multimedia + Suciedad",
     mods: ["multimedia-santi", "plugin-suciedad"],
+    precio: 25000
+  },
+  {
+    id: "combo-camaras-lluvia",
+    nombre: "Combo Cámaras + Lluvia",
+    mods: ["real-cameras-santitrucks", "santi-mod-de-lluvia"],
+    precio: 17000
+  },
+  {
+    id: "combo-camaras-suciedad",
+    nombre: "Combo Cámaras + Suciedad",
+    mods: ["real-cameras-santitrucks", "plugin-suciedad"],
+    precio: 22000
+  },
+  {
+    id: "combo-ruta-completa-camaras",
+    nombre: "Combo Ruta Completa + Cámaras",
+    mods: ["santi-mod-de-suspension", "santi-mod-de-lluvia", "santi-pack-de-sonidos", "real-cameras-santitrucks"],
     precio: 25000
   }
 ];
